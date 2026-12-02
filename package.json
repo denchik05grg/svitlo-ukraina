@@ -1,0 +1,10 @@
+{
+  "name": "svitlo-ukraina",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python -m http.server 8000 --directory docs",
+    "test": "node tests/test_sources.mjs && node tests/test_logic.mjs",
+    "check": "node tests/check_live.mjs"
+  }
+}
